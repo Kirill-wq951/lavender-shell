@@ -1,0 +1,155 @@
+{
+  "Arrow": {
+    "title": "Основной",
+    "file": "arrow.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "Help": {
+    "title": "Справка",
+    "file": "help.svg",
+    "hotspot": [
+      11,
+      11
+    ],
+    "animated": false
+  },
+  "AppStarting": {
+    "title": "Фоновая работа",
+    "file": "appstarting.svg",
+    "hotspot": [
+      11,
+      11
+    ],
+    "animated": true
+  },
+  "Wait": {
+    "title": "Занят",
+    "file": "wait.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": true
+  },
+  "Crosshair": {
+    "title": "Точное выделение",
+    "file": "crosshair.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "IBeam": {
+    "title": "Выделение текста",
+    "file": "ibeam.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "NWPen": {
+    "title": "Рукописный ввод",
+    "file": "nwpen.svg",
+    "hotspot": [
+      6,
+      26
+    ],
+    "animated": false
+  },
+  "No": {
+    "title": "Недоступно",
+    "file": "no.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "SizeNS": {
+    "title": "Вертикальный размер",
+    "file": "sizens.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "SizeWE": {
+    "title": "Горизонтальный размер",
+    "file": "sizewe.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "SizeNWSE": {
+    "title": "Диагональ ↖ ↘",
+    "file": "sizenwse.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "SizeNESW": {
+    "title": "Диагональ ↗ ↙",
+    "file": "sizenesw.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "SizeAll": {
+    "title": "Перемещение",
+    "file": "sizeall.svg",
+    "hotspot": [
+      16,
+      16
+    ],
+    "animated": false
+  },
+  "UpArrow": {
+    "title": "Альтернативный",
+    "file": "uparrow.svg",
+    "hotspot": [
+      16,
+      3
+    ],
+    "animated": false
+  },
+  "Hand": {
+    "title": "Ссылка / рука",
+    "file": "hand.svg",
+    "hotspot": [
+      13,
+      5
+    ],
+    "animated": false
+  },
+  "Pin": {
+    "title": "Выбор расположения",
+    "file": "pin.svg",
+    "hotspot": [
+      11,
+      11
+    ],
+    "animated": false
+  },
+  "Person": {
+    "title": "Выбор человека",
+    "file": "person.svg",
+    "hotspot": [
+      11,
+      11
+    ],
+    "animated": false
+  }
+}

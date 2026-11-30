@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Ядро оболочки: WinUI 3 без упаковки, зависит от установленного рантайма Windows App SDK 2.6.4.
+    Интерфейс собирается кодом, без XAML-разметки. Сборка для работы — dotnet publish -p:PublishAot=true.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.22621.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion>10.0.22621.0</SupportedOSPlatformVersion>
+    <UseWinUI>true</UseWinUI>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>false</WindowsAppSDKSelfContained>
+    <AssemblyName>lavender</AssemblyName>
+    <RootNamespace>Lavender</RootNamespace>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <ApplicationManifest>..\app.manifest</ApplicationManifest>
+    <SelfContained>false</SelfContained>
+    <PublishTrimmed Condition="'$(PublishAot)' == 'true'">true</PublishTrimmed>
+    <SelfContained Condition="'$(PublishAot)' == 'true'">true</SelfContained>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <!--
+      Не мета-пакет Microsoft.WindowsAppSDK, а только нужные части: мета-пакет тянет в папку сборки
+      onnxruntime и DirectML (≈ 40 МБ, AI/ML), которые оболочке не нужны.
+    -->
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.6.4" />
+    <PackageReference Include="Microsoft.WindowsAppSDK.Runtime" Version="2.6.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\*.cs" Link="Shared\%(Filename)%(Extension)" />
+    <Content Include="..\..\design\tokens.json" Link="tokens.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Иконки приложений VOID — векторные SVG, масштабируются без потери чёткости. -->
+    <Content Include="..\..\design\icons\apps\*.svg" Link="Assets\AppIcons\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Шрифты: без скобок в имени файла, чтобы ссылка ms-appx разбиралась без экранирования. -->
+    <Content Include="..\..\design\fonts\onest\Onest[wght].ttf" Link="Assets\Fonts\Onest.ttf" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\design\fonts\jetbrains-mono\JetBrainsMono[wght].ttf" Link="Assets\Fonts\JetBrainsMono.ttf" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Островок виджетов: точечные цифры часов и звуки помодоро (CC0). -->
+    <Content Include="..\..\design\clock-glyphs.json" Link="Assets\clock-glyphs.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\design\sounds\*.wav" Link="Assets\Sounds\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

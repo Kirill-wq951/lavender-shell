@@ -1,0 +1,31 @@
+{
+  "_": "Сгенерировано design/tools/gen-windhawk-styles.py из design/tokens.json — не править руками.",
+  "mod": "windows-11-file-explorer-styler",
+  "settings": {
+    "styleConstants[0]": "panel=#F70E0C13",
+    "styleConstants[1]": "card=#0DC1A5E4",
+    "styleConstants[2]": "stroke=#21C1A5E4",
+    "styleConstants[3]": "strokeHover=#6BC1A5E4",
+    "styleConstants[4]": "text=#FFE6DAF2",
+    "styleConstants[5]": "text2=#FFB0A3BF",
+    "styleConstants[6]": "head=#FFB0A3BF",
+    "styleConstants[7]": "accentSoft=#1AC1A5E4",
+    "controlStyles[0].target": "Grid#NavigationBarControlGrid",
+    "controlStyles[0].styles[0]": "Background=$panel",
+    "controlStyles[1].target": "FileExplorerExtensions.CommandBarControl_Wave1 > Grid, Grid#CommandBarControlRootGrid",
+    "controlStyles[1].styles[0]": "Background=$panel",
+    "controlStyles[1].styles[1]": "BorderThickness=0",
+    "controlStyles[2].target": "Grid#PART_LayoutRoot",
+    "controlStyles[2].styles[0]": "Background=$card",
+    "controlStyles[2].styles[1]": "BorderBrush=$stroke",
+    "controlStyles[2].styles[2]": "BorderThickness=1",
+    "controlStyles[2].styles[3]": "CornerRadius=10",
+    "controlStyles[3].target": "AutoSuggestBox#FileExplorerSearchBox > Grid#LayoutRoot > TextBox > Grid@CommonStates > Border#BorderElement",
+    "controlStyles[3].styles[0]": "Background=$card",
+    "controlStyles[3].styles[1]": "BorderBrush=$stroke",
+    "controlStyles[3].styles[2]": "BorderThickness=1",
+    "controlStyles[3].styles[3]": "CornerRadius=10",
+    "controlStyles[4].target": "TabViewItem > Grid#LayoutRoot",
+    "controlStyles[4].styles[0]": "CornerRadius=8"
+  }
+}

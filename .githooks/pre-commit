@@ -1,0 +1,3 @@
+#!/bin/sh
+# Проверка на секреты перед коммитом. Подключение: git config core.hooksPath .githooks
+exec powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(git rev-parse --show-toplevel)/scripts/check-secrets.ps1"

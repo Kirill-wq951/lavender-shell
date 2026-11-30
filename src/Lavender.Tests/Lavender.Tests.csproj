@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Тесты чистой логики ядра: файлы без WinUI подключаются ссылками, само ядро (WinUI, AOT) не собирается. -->
+  <PropertyGroup>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Compile Include="..\Lavender\Core\Config.cs" Link="Linked\Config.cs" />
+    <Compile Include="..\Lavender\Core\Modes.cs" Link="Linked\Modes.cs" />
+    <Compile Include="..\Lavender\Core\RotatingLog.cs" Link="Linked\RotatingLog.cs" />
+    <Compile Include="..\Lavender\Core\NoMinimize.cs" Link="Linked\NoMinimize.cs" />
+    <Compile Include="..\Lavender\Apps\WindowRules.cs" Link="Linked\WindowRules.cs" />
+    <Compile Include="..\Lavender\Apps\PinOrder.cs" Link="Linked\PinOrder.cs" />
+    <Compile Include="..\Lavender\Sys\BatteryIcon.cs" Link="Linked\BatteryIcon.cs" />
+    <Compile Include="..\Lavender\Sys\Coverage.cs" Link="Linked\Coverage.cs" />
+    <Compile Include="..\Lavender\Data\ICal.cs" Link="Linked\ICal.cs" />
+    <Compile Include="..\Lavender\Data\Pomodoro.cs" Link="Linked\Pomodoro.cs" />
+    <Compile Include="..\Lavender\Data\Weather.cs" Link="Linked\Weather.cs" />
+    <Compile Include="..\Lavender\Widgets\Ru.cs" Link="Linked\Ru.cs" />
+    <Compile Include="..\Lavender\Launcher\Hotkey.cs" Link="Linked\Hotkey.cs" />
+    <Compile Include="..\Lavender\Launcher\Calc.cs" Link="Linked\Calc.cs" />
+    <Compile Include="..\Lavender\Launcher\Ranking.cs" Link="Linked\Ranking.cs" />
+    <Compile Include="..\Lavender\Launcher\Commands.cs" Link="Linked\Commands.cs" />
+  </ItemGroup>
+</Project>

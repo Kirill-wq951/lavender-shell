@@ -1,0 +1,5 @@
+* text=auto
+# Хуки исполняет sh из Git for Windows — только LF
+.githooks/* text eol=lf
+*.ps1 text eol=crlf
+*.png binary

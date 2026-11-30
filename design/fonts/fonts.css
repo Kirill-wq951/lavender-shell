@@ -1,0 +1,4 @@
+/* Локальные шрифты VOID (OFL 1.1, лицензии — OFL.txt в папке каждого шрифта). Вариативные, ось wght. */
+@font-face { font-family: "Onest"; src: url("onest/Onest[wght].ttf") format("truetype"); font-weight: 100 900; font-display: block; }
+@font-face { font-family: "JetBrains Mono"; src: url("jetbrains-mono/JetBrainsMono[wght].ttf") format("truetype"); font-weight: 100 800; font-display: block; }
+@font-face { font-family: "Pixelify Sans"; src: url("pixelify-sans/PixelifySans[wght].ttf") format("truetype"); font-weight: 400 700; font-display: block; }
